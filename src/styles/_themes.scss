@@ -1,0 +1,38 @@
+html,
+html[theme-mode="light"] {
+  --color-text: #111111;
+  /* Primarios */
+  --color-primary: var(--primary);
+  --color-primary-600: var(--primary-600);
+  --color-primary-700: var(--primary-700);
+  --color-on-primary: var(--on-primary);
+
+  /* Neutros */
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  /* Estados */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+
+  color-scheme: light;
+}
+
+html[theme-mode="dark"] {
+  --color-text: white;
+
+  --color-bg: #0f1115;
+  --color-surface: #151821;
+  --color-text: #eaedf2;
+  --color-text-muted: #a6b0bf;
+  --color-border: #2a3140;
+  --color-primary: #6aa6ff;
+  --color-primary-600: #4d89e8;
+  --color-primary-700: #3a6dbf;
+
+  color-scheme: dark;
+}

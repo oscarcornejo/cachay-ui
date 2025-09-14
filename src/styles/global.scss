@@ -1,0 +1,17 @@
+@use "./variables";
+@use "./spacing";
+@use "./typography";
+@use "./radius";
+@use "./shadow";
+@use "./themes";
+@use "./reset";
+
+html[theme-mode="light"] body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+html[theme-mode="dark"] body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}

@@ -1,0 +1,68 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  .label {
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.25rem;
+  }
+
+  .input {
+    width: auto;
+    background-color: white;
+    padding: 8px;
+    border: 1px solid rgb(209 213 219);
+
+    &.small {
+      height: 38px;
+    }
+
+    &.medium {
+      height: 40px;
+    }
+
+    &.large {
+      height: 48px;
+    }
+
+    &.rounded-none {
+      border-radius: 0px;
+    }
+
+    &.rounded-sm {
+      border-radius: 2px;
+    }
+
+    &.rounded-md {
+      border-radius: 6px;
+    }
+
+    &.rounded-lg {
+      border-radius: 8px;
+    }
+
+    &.rounded-full {
+      border-radius: 9999px;
+    }
+
+    &.is-not-disabled {
+      border-color: green;
+      &:focus {
+        outline: none;
+      }
+    }
+
+    &.is-disabled {
+      cursor: not-allowed;
+      pointer-events: none;
+      background-color: rgba(243, 244, 246, 0.5);
+    }
+  }
+
+  .error {
+    color: rgb(239 68 68);
+  }
+}
